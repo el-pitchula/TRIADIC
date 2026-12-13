@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.slxc
+
+# Generated data and outputs
+results/figures/*
+results/animations/*
+results/datasets/*
+!results/figures/.gitkeep
+!results/animations/.gitkeep
+!results/datasets/.gitkeep
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

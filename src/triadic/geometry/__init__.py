@@ -1,0 +1,1 @@
+"""Geometric configurations and transformations."""

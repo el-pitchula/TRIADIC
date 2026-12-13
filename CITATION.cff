@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use TRIADIC, please cite the repository and the specific release."
+title: "TRIADIC: Computational Algebra & Mathematical Physics Laboratory"
+type: software
+license: MIT
+version: 0.1.0
+date-released: 2026-12-13
+abstract: >-
+  An exploratory computational environment for algebraic structures,
+  geometric transformations, quaternion methods, and quantum representations.
