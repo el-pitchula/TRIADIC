@@ -32,3 +32,11 @@ def test_hamilton_product_is_not_commutative_for_basis_units():
     j = np.array([0, 0, 1, 0], dtype=float)
     np.testing.assert_allclose(multiply(i, j), [0, 0, 0, 1])
     np.testing.assert_allclose(multiply(j, i), [0, 0, 0, -1])
+
+def test_normalization_returns_unit_quaternion():
+    q = np.array([2.0, 0.0, 0.0, 0.0])
+
+    result = normalize(q)
+
+    np.testing.assert_allclose(result, [1.0, 0.0, 0.0, 0.0])
+    assert np.linalg.norm(result) == pytest.approx(1.0)

@@ -26,3 +26,22 @@ def test_spin_commutation_relations():
 
 def test_spin_squared_casimir_identity():
     np.testing.assert_allclose(spin_squared(), 2 * np.eye(3), atol=1e-12)
+
+
+def test_all_spin_operators_have_correct_dimensions():
+    for operator in spin_one_operators():
+        assert operator.shape == (3, 3)
+
+
+def test_spin_x_and_y_spectra():
+    sx, sy, _ = spin_one_operators()
+
+    expected = [-1, 0, 1]
+
+    np.testing.assert_allclose(
+        np.linalg.eigvalsh(sx), expected, atol=1e-12
+    )
+
+    np.testing.assert_allclose(
+        np.linalg.eigvalsh(sy), expected, atol=1e-12
+    )
